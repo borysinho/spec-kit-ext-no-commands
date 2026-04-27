@@ -1,0 +1,33 @@
+schema_version: "1.0"
+
+extension:
+  id: "sdd-gateway"
+  name: "SDD Gateway"
+  version: "0.1.0"
+  description: "Punto de entrada único para SDD: clasifica tareas, elige el flujo correcto y guía al usuario sin que necesite conocer los comandos de spec-kit."
+  author: "SDD Gateway contributors"
+  repository: "https://github.com/sdd-gateway/spec-kit-sdd-gateway"
+  license: "MIT"
+  homepage: "https://github.com/sdd-gateway/spec-kit-sdd-gateway"
+
+requires:
+  speckit_version: ">=0.7.0"
+
+provides:
+  commands:
+    - name: "speckit.sdd-gateway.start"
+      file: "commands/speckit.sdd-gateway.start.md"
+      description: "Punto de entrada único. Describe tu tarea; Gateway elige el flujo SDD adecuado y lo ejecuta."
+    - name: "speckit.sdd-gateway.status"
+      file: "commands/speckit.sdd-gateway.status.md"
+      description: "Muestra el estado actual del proyecto SDD: features activas, fase en curso y alertas de salud."
+    - name: "speckit.sdd-gateway.impact"
+      file: "commands/speckit.sdd-gateway.impact.md"
+      description: "Genera un Impact Report analizando el codebase existente antes de especificar una feature."
+
+tags:
+  - "process"
+  - "orchestration"
+  - "triage"
+  - "brownfield"
+  - "onboarding"
